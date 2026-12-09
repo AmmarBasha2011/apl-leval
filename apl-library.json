@@ -1,20 +1,20 @@
 {
-  "name": "leval",
-  "package": "leval",
-  "version": "1.0.0",
-  "title": "مكتبة leval — مكتبة leval للغة APL للغة APL",
-  "description": "مكتبة leval للغة APL. كلمات عربية للغة APL تلف حزمة leval.",
-  "entry": "leval_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "leval"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "leval"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-leval"
+ "name": "leval",
+ "package": "leval",
+ "version": "1.0.0",
+ "title": "مكتبة leval للغة APL",
+ "description": "مكتبة leval للغة APL. كلمات عربية للغة APL تلف حزمة leval.",
+ "entry": "leval_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "leval"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "leval"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-leval"
 }
