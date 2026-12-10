@@ -3,7 +3,7 @@
  "package": "leval",
  "version": "1.0.0",
  "title": "مكتبة leval للغة APL",
- "description": "مكتبة leval للغة APL. كلمات عربية للغة APL تلف حزمة leval.",
+ "description": "تقييم محدود للتعابير بأسماء عربية: إعادة كتابة المعرّفات والمقاطع.",
  "entry": "leval_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
